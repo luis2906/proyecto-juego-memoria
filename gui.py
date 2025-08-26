@@ -94,7 +94,7 @@ class MemoryGameGUI:
         self.new_game_btn.grid(row=self.rows+4, column=0, columnspan=self.cols, pady=(10, 0))
 
     def update_board(self):
-        width, height, card_font = self.get_card_size()
+        self.get_card_size()
         for r in range(self.rows):
             for c in range(self.cols):
                 card = self.logic.cards[r][c]
